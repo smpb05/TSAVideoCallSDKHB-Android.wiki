@@ -11,7 +11,7 @@ TSAVideoCallSDKHB - клиентский SDK для разработки Android
 [Посмотреть инструкцию](https://github.com/smpb05/TSAVideoCallSDKHB-Android/wiki/%D0%98%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F)
 
 ##  Пример кода
-Пример кода на GitHub [Android sample app repo]()
+Пример кода на GitHub [Android sample app repo](https://github.com/smpb05/Sample-VideoCall-Android-HB)
 
 ##  Системные Требования
 
