@@ -15,6 +15,6 @@ TSAVideoCallSDKHB - клиентский SDK для разработки Android
 
 ##  Системные Требования
 
-* TSAVideoCallSDKHB поддерживает Android 21 и выше
+* TSAVideoCallSDKHB поддерживает Android 5.0 и выше
 * Наличие камеры и микрофона на устройстве
 * Наличие интернета  Wi-Fi, 3G/4G/LTE
